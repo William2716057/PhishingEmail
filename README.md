@@ -1,6 +1,6 @@
 # Phishing Email Writeup for Hack The Box
 
-## Step one
+## Steps
 ### download, unzip and view files
   ```
   unzip PhishingEmail
