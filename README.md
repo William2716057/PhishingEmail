@@ -215,5 +215,10 @@ If you perfer not to receive further communication please unsubscribe<a href="ht
 --000000000000B0MNRUNyYR84HR9a--
 --000000000000SGCNuB7Qm6umj710elBSQB--
 ```
-### This is a lot to read so I created a tool allowing us to view the information parsed graphically
+### This is a lot to read so I created a tool allowing us to view the information parsed graphically https://william2716057.github.io/emailForensics/
+
+### This gives us a much easier view
+
+<img width="1262" height="911" alt="Screenshot 2026-12-26 125705" src="https://github.com/user-attachments/assets/6cacf97b-1d84-4101-b94d-c4c674eba7b3" />
+
 
