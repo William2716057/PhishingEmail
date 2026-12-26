@@ -240,7 +240,9 @@ Is the domain mentioned in the previous question suspicious?
 
 What is the sender IP address listed in the Received-SPF header?
 
+<img width="1272" height="362" alt="Screenshot 2026-12-26 131045" src="https://github.com/user-attachments/assets/b6f47327-d0e0-47be-ab74-6acb4585547f" />
+
+
 Is this email a phishing email?
 
-
-
+Yes
