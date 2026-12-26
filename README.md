@@ -235,6 +235,9 @@ What is the domain name of the url in this mail?
 
 Is the domain mentioned in the previous question suspicious?
 
+<img width="1875" height="667" alt="Screenshot 2026-12-26 130747" src="https://github.com/user-attachments/assets/f45a2ed3-3155-4b0e-87e6-2537a0e96a6c" />
+
+
 What is the sender IP address listed in the Received-SPF header?
 
 Is this email a phishing email?
