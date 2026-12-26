@@ -245,4 +245,4 @@ What is the sender IP address listed in the Received-SPF header?
 
 Is this email a phishing email?
 
-Yes
+Two out of three vendors reported the link as a phishing link, it is using a Google Cloud storage service and has been disguised using a misleading Paypal button. We can confidently classify this as a phishing email.
