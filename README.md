@@ -230,6 +230,9 @@ What is the return path of the email?
 
 What is the domain name of the url in this mail?
 
+<img width="620" height="387" alt="Screenshot 2026-12-26 130602" src="https://github.com/user-attachments/assets/42854f51-203a-440c-8bb4-40c9c9c83e19" />
+
+
 Is the domain mentioned in the previous question suspicious?
 
 What is the sender IP address listed in the Received-SPF header?
