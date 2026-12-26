@@ -225,6 +225,9 @@ If you perfer not to receive further communication please unsubscribe<a href="ht
 
 What is the return path of the email?
 
+<img width="622" height="301" alt="Screenshot 2026-12-26 130339" src="https://github.com/user-attachments/assets/feb060a9-3dfc-4bcd-9028-8463ab6a4591" />
+
+
 What is the domain name of the url in this mail?
 
 Is the domain mentioned in the previous question suspicious?
