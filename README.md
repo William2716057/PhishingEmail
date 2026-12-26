@@ -221,4 +221,17 @@ If you perfer not to receive further communication please unsubscribe<a href="ht
 
 <img width="1262" height="911" alt="Screenshot 2026-12-26 125705" src="https://github.com/user-attachments/assets/6cacf97b-1d84-4101-b94d-c4c674eba7b3" />
 
+### Now we can begin on the questions
+
+What is the return path of the email?
+
+What is the domain name of the url in this mail?
+
+Is the domain mentioned in the previous question suspicious?
+
+What is the sender IP address listed in the Received-SPF header?
+
+Is this email a phishing email?
+
+
 
